@@ -1,6 +1,6 @@
 ## Instructions
 
-To save songs/artists to a file, select option 10 in the menu.
+To save songs/artists to a file, select that option in the menu.
 
 ## Outcomes
 
