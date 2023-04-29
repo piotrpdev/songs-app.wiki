@@ -20,6 +20,6 @@ Since the only thing being stored is an `ArrayList` of songs/artists, the files 
 
 ## See also
 
-For instructions on how to load your songs/artists from a file, see the wiki section on [_"Load Notes from File"_](https://github.com/piotrpdev/songs-app/wiki/Load-Songs-or-Artists-from-File)
+For instructions on how to load your songs/artists from a file, see the wiki section on [_"Load Songs or Artists from File"_](https://github.com/piotrpdev/songs-app/wiki/Load-Songs-or-Artists-from-File)
 
-For instructions on how to save your songs/artists to a file, see the wiki section on [_"Save Notes to File"_](https://github.com/piotrpdev/songs-app/wiki/Save-Songs-or-Artists-to-File)
+For instructions on how to save your songs/artists to a file, see the wiki section on [_"Save Songs or Artists to File"_](https://github.com/piotrpdev/songs-app/wiki/Save-Songs-or-Artists-to-File)
