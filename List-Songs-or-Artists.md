@@ -8,7 +8,7 @@ Several options are available:
 - Active - Only show the active songs (not archived)
 - Archived - Only show the archived songs
 - By Priority - Only show songswith a priority of your choosing
-- Stale - Only show songsthat have not been updated in x days (you choose how many)
+- Stale - Only show songs that have not been updated in x days (you choose how many)
 - Important - Only show songs that have a priority of 1
 
 > Only 'All' is available for both song and artist.
